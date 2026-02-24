@@ -24,21 +24,21 @@ export default function Home() {
   }, [])
 
   const heroImages = [
-    'https://images.unsplash.com/photo-1519671482677-e7e4b4b3c1b0?w=800&h=600&fit=crop',
-    'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&h=600&fit=crop',
-    'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=600&fit=crop',
-    'https://images.unsplash.com/photo-1519671482677-e7e4b4b3c1b0?w=800&h=600&fit=crop',
+    '/nigerian-wedding-1.jpg',
+    '/nigerian-engagement-1.jpg',
+    '/nigerian-owambe-1.jpg',
+    '/nigerian-anniversary-1.jpg',
   ]
 
   const galleryImages = [
-    'https://images.unsplash.com/photo-1519671482677-e7e4b4b3c1b0?w=400&h=400&fit=crop',
-    'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=400&h=400&fit=crop',
-    'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=400&fit=crop',
-    'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=400&h=400&fit=crop',
-    'https://images.unsplash.com/photo-1520763185298-1b434c919eba?w=400&h=400&fit=crop',
-    'https://images.unsplash.com/photo-1519167758481-dc8986ba6c28?w=400&h=400&fit=crop',
-    'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=400&h=400&fit=crop',
-    'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=400&fit=crop',
+    '/nigerian-wedding-1.jpg',
+    '/nigerian-engagement-1.jpg',
+    '/nigerian-owambe-1.jpg',
+    '/nigerian-corporate-1.jpg',
+    '/nigerian-surprise-1.jpg',
+    '/nigerian-reception-1.jpg',
+    '/nigerian-party-1.jpg',
+    '/nigerian-anniversary-1.jpg',
   ]
 
   const services = [
@@ -86,7 +86,7 @@ export default function Home() {
             <a href="#contact" className="hover:text-primary transition text-sm font-medium">
               Contact
             </a>
-            <button className="bg-primary text-primary-foreground px-6 py-2 rounded hover:bg-accent transition font-medium text-sm">
+            <button className="bg-primary text-primary-foreground px-4 sm:px-6 py-2 rounded hover:bg-accent transition font-medium text-xs sm:text-sm whitespace-nowrap">
               Book Now
             </button>
           </div>
@@ -113,7 +113,7 @@ export default function Home() {
               <a href="#contact" className="block hover:text-primary transition font-medium">
                 Contact
               </a>
-              <button className="w-full bg-primary text-primary-foreground px-6 py-2 rounded hover:bg-accent transition font-medium">
+              <button className="w-full bg-primary text-primary-foreground px-4 sm:px-6 py-2.5 sm:py-3 rounded hover:bg-accent transition font-medium text-sm sm:text-base">
                 Book Now
               </button>
             </div>
@@ -137,9 +137,9 @@ export default function Home() {
               <p className="text-lg text-muted-foreground mb-8 max-w-md">
                 Transform your special occasions into extraordinary celebrations with Tienah Events Manager – where luxury meets Nigerian elegance.
               </p>
-              <button className="bg-primary text-primary-foreground px-8 py-3 rounded w-fit hover:bg-accent transition font-semibold flex items-center gap-2 group">
+              <button className="bg-primary text-primary-foreground px-6 sm:px-8 py-2.5 sm:py-3 rounded w-fit hover:bg-accent transition font-semibold flex items-center gap-2 group text-sm sm:text-base">
                 Get Started
-                <ArrowRight size={18} className="group-hover:translate-x-1 transition" />
+                <ArrowRight size={16} className="sm:size-[18px] group-hover:translate-x-1 transition" />
               </button>
             </div>
 
@@ -220,7 +220,7 @@ export default function Home() {
               <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
                 We believe every event tells a story. From vibrant Owambe weddings to intimate surprise setups, we craft moments that resonate for a lifetime.
               </p>
-              <button className="bg-primary text-primary-foreground px-8 py-3 rounded hover:bg-accent transition font-semibold">
+              <button className="bg-primary text-primary-foreground px-6 sm:px-8 py-2.5 sm:py-3 rounded hover:bg-accent transition font-semibold text-sm sm:text-base">
                 Learn More
               </button>
             </div>
@@ -355,7 +355,7 @@ export default function Home() {
               </div>
               <button
                 type="submit"
-                className="w-full bg-primary text-primary-foreground py-3 rounded font-semibold hover:bg-accent transition"
+                className="w-full bg-primary text-primary-foreground py-2.5 sm:py-3 rounded font-semibold hover:bg-accent transition text-sm sm:text-base"
               >
                 Send Inquiry
               </button>
