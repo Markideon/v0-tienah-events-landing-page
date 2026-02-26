@@ -90,7 +90,7 @@ export default function Home() {
             <a href="#services" className="nav-link">
               Services
             </a>
-            <a href="#gallery" className="nav-link">
+            <a href="/gallery" className="nav-link">
               Gallery
             </a>
             <a href="#contact" className="nav-link">
@@ -111,13 +111,14 @@ export default function Home() {
         </div>
 
         {/* Mobile Menu */}
+        {/* Mobile Menu */}
         {isMenuOpen && (
           <div className="md:hidden glassmorphic border-t">
             <div className="px-6 py-6 space-y-4">
               <a href="#services" className="nav-link block">
                 Services
               </a>
-              <a href="#gallery" className="nav-link block">
+              <a href="/gallery" className="nav-link block">
                 Gallery
               </a>
               <a href="#contact" className="nav-link block">
