@@ -70,33 +70,33 @@ export default function Home() {
       {/* Navigation */}
       <nav
         className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-          isScrolled ? 'bg-background/95 backdrop-blur shadow-sm' : 'bg-transparent'
+          isScrolled ? 'glassmorphic' : 'bg-transparent'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 sm:py-4 flex justify-between items-center">
-          <a href="#" className="hover:opacity-80 transition">
+        <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-3 sm:py-4 flex justify-between items-center">
+          <a href="#" className="logo-hover">
             <Image
               src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Tienah%20Brand2-nUbmotBex7tfvWnb8C9Iyu33CmkoJR.jpg"
               alt="Tienah Events"
-              width={140}
+              width={160}
               height={80}
-              className="h-12 sm:h-16 w-auto"
+              className="h-14 sm:h-16 w-auto"
               priority
             />
           </a>
 
           {/* Desktop Menu */}
-          <div className="hidden md:flex gap-8 items-center">
-            <a href="#services" className="hover:text-primary transition text-sm font-medium">
+          <div className="hidden md:flex gap-10 lg:gap-12 items-center">
+            <a href="#services" className="nav-link">
               Services
             </a>
-            <a href="#gallery" className="hover:text-primary transition text-sm font-medium">
+            <a href="#gallery" className="nav-link">
               Gallery
             </a>
-            <a href="#contact" className="hover:text-primary transition text-sm font-medium">
+            <a href="#contact" className="nav-link">
               Contact
             </a>
-            <button className="bg-primary text-primary-foreground px-4 sm:px-6 py-2 rounded hover:bg-accent transition font-medium text-xs sm:text-sm whitespace-nowrap">
+            <button className="premium-button px-6 py-2.5 rounded text-sm whitespace-nowrap">
               Book Now
             </button>
           </div>
@@ -112,18 +112,18 @@ export default function Home() {
 
         {/* Mobile Menu */}
         {isMenuOpen && (
-          <div className="md:hidden bg-background/95 backdrop-blur border-t border-border">
-            <div className="px-4 py-4 space-y-4">
-              <a href="#services" className="block hover:text-primary transition font-medium">
+          <div className="md:hidden glassmorphic border-t">
+            <div className="px-6 py-6 space-y-4">
+              <a href="#services" className="nav-link block">
                 Services
               </a>
-              <a href="#gallery" className="block hover:text-primary transition font-medium">
+              <a href="#gallery" className="nav-link block">
                 Gallery
               </a>
-              <a href="#contact" className="block hover:text-primary transition font-medium">
+              <a href="#contact" className="nav-link block">
                 Contact
               </a>
-              <button className="w-full bg-primary text-primary-foreground px-4 sm:px-6 py-2.5 sm:py-3 rounded hover:bg-accent transition font-medium text-sm sm:text-base">
+              <button className="w-full premium-button px-6 py-3 rounded text-base">
                 Book Now
               </button>
             </div>
@@ -132,43 +132,39 @@ export default function Home() {
       </nav>
 
       {/* Hero Section */}
-      <section className="min-h-screen flex items-center pt-20 md:pt-0">
-        <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-20 md:py-0">
-          <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+      <section className="min-h-screen flex items-center pt-28 md:pt-0">
+        <div className="max-w-7xl mx-auto w-full px-6 sm:px-8 lg:px-12 py-20 md:py-0">
+          <div className="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
             {/* Left Side - Typography */}
             <div className="flex flex-col justify-center">
-              <h1 className="font-serif text-5xl md:text-6xl lg:text-7xl font-bold text-foreground leading-tight mb-6 text-balance">
-                CRAFTING
+              <h1 className="font-sans font-black text-5xl md:text-6xl lg:text-7xl text-foreground leading-tight mb-8 text-balance tracking-tight">
+                Crafting
                 <br />
-                UNFORGETTABLE
+                <span className="text-primary">Unforgettable</span>
                 <br />
-                MOMENTS
+                Moments
               </h1>
-              <p className="text-lg text-muted-foreground mb-8 max-w-md">
+              <p className="text-lg md:text-xl text-muted-foreground mb-10 max-w-lg leading-relaxed">
                 Transform your special occasions into extraordinary celebrations with Tienah Events Manager – where luxury meets Nigerian elegance.
               </p>
-              <button className="bg-primary text-primary-foreground px-6 sm:px-8 py-2.5 sm:py-3 rounded w-fit hover:bg-accent transition font-semibold flex items-center gap-2 group text-sm sm:text-base">
-                Get Started
-                <ArrowRight size={16} className="sm:size-[18px] group-hover:translate-x-1 transition" />
+              <button className="premium-button px-8 py-3 rounded w-fit flex items-center gap-3 group text-base shadow-lg">
+                Book Now
+                <ArrowRight size={18} className="group-hover:translate-x-1 transition" />
               </button>
             </div>
 
             {/* Right Side - Image Carousel */}
-            <div className="relative h-96 md:h-full md:min-h-screen rounded overflow-hidden">
-              {heroImages.map((img, idx) => (
-                <div
-                  key={idx}
-                  className={`absolute inset-0 transition-opacity duration-1000 ${
-                    idx === currentImageIndex ? 'opacity-100' : 'opacity-0'
+            <div className="relative h-96 md:h-full md:min-h-screen rounded-2xl overflow-hidden shadow-2xl">
+              <div className="absolute inset-0 bg-gradient-to-br from-primary/30 to-accent/20 z-10"></div>
+              {heroImages.map((image, index) => (
+                <img
+                  key={index}
+                  src={image}
+                  alt={`Event ${index + 1}`}
+                  className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${
+                    index === currentImageIndex ? 'opacity-100' : 'opacity-0'
                   }`}
-                >
-                  <img
-                    src={img}
-                    alt={`Event ${idx + 1}`}
-                    className="w-full h-full object-cover"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-secondary/40 to-transparent" />
-                </div>
+                />
               ))}
 
               {/* Carousel Indicators */}
