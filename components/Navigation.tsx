@@ -58,7 +58,7 @@ export default function Navigation() {
             alt="Tienah Events"
             width={160}
             height={80}
-            className="h-14 sm:h-16 w-auto"
+            className="h-14 sm:h-16 w-auto rounded-full"
             priority
           />
         </Link>

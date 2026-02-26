@@ -42,26 +42,33 @@ export default function Contact() {
     {
       icon: Phone,
       label: 'Phone',
-      value: '+234 (800) 123-4567',
-      href: 'tel:+2348001234567',
+      value: '08069303575',
+      href: 'tel:+2348069303575',
     },
     {
       icon: Mail,
       label: 'Email',
-      value: 'hello@tienahevents.com',
-      href: 'mailto:hello@tienahevents.com',
+      value: 'tienaheventsng@gmail.com',
+      href: 'mailto:tienaheventsng@gmail.com',
     },
     {
       icon: MessageCircle,
       label: 'WhatsApp',
-      value: '+234 (800) 123-4567',
-      href: 'https://wa.me/2348001234567',
+      value: '08069303575',
+      href: 'https://wa.me/2348069303575',
     },
   ]
 
   const socialLinks = [
-    { icon: Instagram, href: 'https://instagram.com/tienahevents', label: 'Instagram' },
-    { icon: Facebook, href: 'https://facebook.com/tienahevents', label: 'Facebook' },
+    { icon: Instagram, href: 'https://instagram.com/tienaheventsng', label: 'Instagram' },
+    { icon: Facebook, href: 'https://facebook.com/tienaheventsng', label: 'Facebook' },
+  ]
+
+  const locations = [
+    'Abuja',
+    'Lagos',
+    'Port Harcourt',
+    'Edo State',
   ]
 
   return (
@@ -247,6 +254,42 @@ export default function Contact() {
         </div>
       </section>
 
+      {/* Location Section */}
+      <section className="py-20 bg-secondary/5">
+        <div className="max-w-4xl mx-auto px-6 sm:px-8 lg:px-12 text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            <div className="flex items-center justify-center gap-3 mb-4">
+              <div className="p-3 bg-primary/20 rounded-lg">
+                <MessageCircle className="text-primary" size={28} />
+              </div>
+            </div>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Service Locations</h2>
+            <p className="text-muted-foreground mb-8">
+              We operate across multiple major cities in Nigeria
+            </p>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+              {locations.map((location, idx) => (
+                <motion.div
+                  key={location}
+                  initial={{ opacity: 0, scale: 0.9 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: idx * 0.1 }}
+                  className="bg-card p-6 rounded-xl hover:shadow-lg transition-shadow duration-300"
+                >
+                  <p className="font-semibold text-lg text-primary">{location}</p>
+                </motion.div>
+              ))}
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
       {/* Social Media Section */}
       <section className="py-20">
         <div className="max-w-4xl mx-auto px-6 sm:px-8 lg:px-12 text-center">
@@ -281,6 +324,98 @@ export default function Contact() {
           </motion.div>
         </div>
       </section>
+
+      {/* Footer */}
+      <footer className="border-t border-border py-12">
+        <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+          <div className="grid md:grid-cols-4 gap-8 mb-8">
+            {/* Brand */}
+            <div>
+              <h4 className="font-bold mb-4">Tienah Events</h4>
+              <p className="text-muted-foreground text-sm">
+                Crafting unforgettable moments with luxury and elegance.
+              </p>
+            </div>
+
+            {/* Quick Links */}
+            <div>
+              <h4 className="font-bold mb-4">Quick Links</h4>
+              <ul className="space-y-2">
+                <li>
+                  <Link href="/" className="text-muted-foreground hover:text-primary transition-colors text-sm">
+                    Home
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services" className="text-muted-foreground hover:text-primary transition-colors text-sm">
+                    Services
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/gallery" className="text-muted-foreground hover:text-primary transition-colors text-sm">
+                    Gallery
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            {/* Contact */}
+            <div>
+              <h4 className="font-bold mb-4">Contact</h4>
+              <ul className="space-y-2 text-sm">
+                <li>
+                  <a href="tel:+2348069303575" className="text-muted-foreground hover:text-primary transition-colors">
+                    📱 08069303575
+                  </a>
+                </li>
+                <li>
+                  <a href="mailto:tienaheventsng@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
+                    📧 tienaheventsng@gmail.com
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            {/* Social */}
+            <div>
+              <h4 className="font-bold mb-4">Follow Us</h4>
+              <div className="flex gap-3">
+                <a
+                  href="https://instagram.com/tienaheventsng"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-2 bg-primary/20 rounded hover:bg-primary/30 transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
+                  aria-label="Instagram"
+                >
+                  📷
+                </a>
+                <a
+                  href="https://facebook.com/tienaheventsng"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-2 bg-primary/20 rounded hover:bg-primary/30 transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
+                  aria-label="Facebook"
+                >
+                  👥
+                </a>
+                <a
+                  href="https://wa.me/2348069303575"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-2 bg-primary/20 rounded hover:bg-primary/30 transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
+                  aria-label="WhatsApp"
+                >
+                  💬
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div className="border-t border-border pt-8 text-center text-muted-foreground text-sm">
+            <p>&copy; {new Date().getFullYear()} Tienah Events Manager. All rights reserved. Powered by iDeon Servers</p>
+          </div>
+        </div>
+      </footer>
     </div>
   )
 }

@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useMemo } from 'react'
+import Link from 'next/link'
 import Image from 'next/image'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X, Play } from 'lucide-react'
@@ -292,6 +293,98 @@ export default function GalleryPage() {
           </motion.div>
         )}
       </AnimatePresence>
+
+      {/* Footer */}
+      <footer className="border-t border-border py-12">
+        <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+          <div className="grid md:grid-cols-4 gap-8 mb-8">
+            {/* Brand */}
+            <div>
+              <h4 className="font-bold mb-4">Tienah Events</h4>
+              <p className="text-muted-foreground text-sm">
+                Crafting unforgettable moments with luxury and elegance.
+              </p>
+            </div>
+
+            {/* Quick Links */}
+            <div>
+              <h4 className="font-bold mb-4">Quick Links</h4>
+              <ul className="space-y-2">
+                <li>
+                  <Link href="/" className="text-muted-foreground hover:text-primary transition-colors text-sm">
+                    Home
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services" className="text-muted-foreground hover:text-primary transition-colors text-sm">
+                    Services
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/contact" className="text-muted-foreground hover:text-primary transition-colors text-sm">
+                    Contact
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            {/* Contact */}
+            <div>
+              <h4 className="font-bold mb-4">Contact</h4>
+              <ul className="space-y-2 text-sm">
+                <li>
+                  <a href="tel:+2348069303575" className="text-muted-foreground hover:text-primary transition-colors">
+                    📱 08069303575
+                  </a>
+                </li>
+                <li>
+                  <a href="mailto:tienaheventsng@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
+                    📧 tienaheventsng@gmail.com
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            {/* Social */}
+            <div>
+              <h4 className="font-bold mb-4">Follow Us</h4>
+              <div className="flex gap-3">
+                <a
+                  href="https://instagram.com/tienaheventsng"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-2 bg-primary/20 rounded hover:bg-primary/30 transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
+                  aria-label="Instagram"
+                >
+                  📷
+                </a>
+                <a
+                  href="https://facebook.com/tienaheventsng"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-2 bg-primary/20 rounded hover:bg-primary/30 transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
+                  aria-label="Facebook"
+                >
+                  👥
+                </a>
+                <a
+                  href="https://wa.me/2348069303575"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-2 bg-primary/20 rounded hover:bg-primary/30 transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
+                  aria-label="WhatsApp"
+                >
+                  💬
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div className="border-t border-border pt-8 text-center text-muted-foreground text-sm">
+            <p>&copy; {new Date().getFullYear()} Tienah Events Manager. All rights reserved. Powered by iDeon Servers</p>
+          </div>
+        </div>
+      </footer>
     </div>
   )
 }

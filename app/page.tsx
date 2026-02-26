@@ -382,14 +382,17 @@ export default function Home() {
               <h4 className="font-bold mb-4">Contact</h4>
               <ul className="space-y-2">
                 <li>
-                  <a href="tel:+2348001234567" className="text-muted-foreground hover:text-primary transition-colors">
-                    +234 (800) 123-4567
+                  <a href="tel:+2348069303575" className="text-muted-foreground hover:text-primary transition-colors">
+                    📱 08069303575
                   </a>
                 </li>
                 <li>
-                  <a href="mailto:hello@tienahevents.com" className="text-muted-foreground hover:text-primary transition-colors">
-                    hello@tienahevents.com
+                  <a href="mailto:tienaheventsng@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
+                    📧 tienaheventsng@gmail.com
                   </a>
+                </li>
+                <li className="text-muted-foreground">
+                  📍 Abuja, Lagos, Port Harcourt, Edo State, Nigeria
                 </li>
               </ul>
             </div>
@@ -399,29 +402,41 @@ export default function Home() {
               <h4 className="font-bold mb-4">Follow Us</h4>
               <div className="flex gap-4">
                 <a
-                  href="https://instagram.com/tienahevents"
+                  href="https://instagram.com/tienaheventsng"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-2 bg-primary/20 rounded hover:bg-primary/30 transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
                   aria-label="Instagram"
+                  title="Instagram"
                 >
                   📷
                 </a>
                 <a
-                  href="https://facebook.com/tienahevents"
+                  href="https://facebook.com/tienaheventsng"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-2 bg-primary/20 rounded hover:bg-primary/30 transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
                   aria-label="Facebook"
+                  title="Facebook"
                 >
                   👥
+                </a>
+                <a
+                  href="https://wa.me/2348069303575"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-2 bg-primary/20 rounded hover:bg-primary/30 transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
+                  aria-label="WhatsApp"
+                  title="WhatsApp"
+                >
+                  💬
                 </a>
               </div>
             </div>
           </div>
 
           <div className="border-t border-border pt-8 text-center text-muted-foreground">
-            <p>&copy; 2024 Tienah Events Manager. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} Tienah Events Manager. All rights reserved. Powered by iDeon Servers</p>
           </div>
         </div>
       </footer>
