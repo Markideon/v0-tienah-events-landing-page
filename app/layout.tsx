@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Geist, Geist_Mono, Playfair_Display } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
+import Navigation from '@/components/Navigation'
 import './globals.css'
 
 const geist = Geist({ subsets: ["latin"] });
@@ -44,6 +45,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${geist.className} ${geistMono.className} ${playfair.variable}`}>
       <body className="font-sans antialiased">
+        <Navigation />
         {children}
         <Analytics />
       </body>
