@@ -95,30 +95,26 @@ export default function Contact() {
       {/* Main Contact Section */}
       <section className="py-20 bg-secondary/5">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-          <div className="grid md:grid-cols-3 gap-12 mb-20">
+          <div className="grid md:grid-cols-3 gap-8 mb-20">
             {/* Contact Info Cards */}
-            {contactInfo.map((info, idx) => {
-              const Icon = info.icon
-              return (
-                <motion.a
-                  key={idx}
-                  href={info.href}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: idx * 0.1 }}
-                  className="bg-card p-8 rounded-xl text-center hover:shadow-lg transition-shadow duration-300 group"
-                >
-                  <div className="p-4 bg-primary/20 rounded-lg w-fit mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
-                    <Icon className="text-primary" size={32} />
-                  </div>
-                  <h3 className="text-xl font-bold mb-2">{info.label}</h3>
-                  <p className="text-muted-foreground hover:text-primary transition-colors duration-200">
-                    {info.value}
-                  </p>
-                </motion.a>
-              )
-            })}
+            {contactInfo.map((info, idx) => (
+              <motion.a
+                key={idx}
+                href={info.href}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: idx * 0.1 }}
+                className="bg-card p-8 rounded-xl border border-border hover:border-primary/50 transition-all duration-300 group"
+              >
+                <h3 className="text-sm font-semibold text-muted-foreground uppercase tracking-wider mb-3">
+                  {info.label}
+                </h3>
+                <p className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors duration-200">
+                  {info.value}
+                </p>
+              </motion.a>
+            ))}
           </div>
 
           {/* Contact Form */}
@@ -411,8 +407,9 @@ export default function Contact() {
             </div>
           </div>
 
-          <div className="border-t border-border pt-8 text-center text-muted-foreground text-sm">
-            <p>&copy; {new Date().getFullYear()} Tienah Events Manager. All rights reserved. Powered by iDeon Servers</p>
+          <div className="border-t border-border pt-8 text-center text-muted-foreground text-sm space-y-1">
+            <p>&copy; {new Date().getFullYear()} Tienah Events Manager.</p>
+            <p>All rights reserved. Powered by iDeon Servers</p>
           </div>
         </div>
       </footer>

@@ -331,8 +331,9 @@ export default function Services() {
             </div>
           </div>
 
-          <div className="border-t border-border pt-8 text-center text-muted-foreground text-sm">
-            <p>&copy; {new Date().getFullYear()} Tienah Events Manager. All rights reserved. Powered by iDeon Servers</p>
+          <div className="border-t border-border pt-8 text-center text-muted-foreground text-sm space-y-1">
+            <p>&copy; {new Date().getFullYear()} Tienah Events Manager.</p>
+            <p>All rights reserved. Powered by iDeon Servers</p>
           </div>
         </div>
       </footer>
