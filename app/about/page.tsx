@@ -39,7 +39,7 @@ export default function AboutPage() {
                 {/* Gold border frame */}
                 <div className="relative bg-white p-2 rounded-2xl border-2 border-primary shadow-2xl">
                   <Image
-                    src="/manager-portrait.jpg"
+                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Gemini_Generated_Image_q5zd13q5zd13q5zd-gEVLbYh5qMCxxd0BbVQ3XUucVMB3uX.png"
                     alt="Event Projects Manager"
                     width={400}
                     height={500}
