@@ -27,15 +27,33 @@ export default function Contact() {
     e.preventDefault()
     setIsLoading(true)
 
-    // Simulate form submission
-    setTimeout(() => {
-      setIsLoading(false)
-      setIsSubmitted(true)
-      setFormData({ name: '', email: '', phone: '', eventDate: '', eventType: '', message: '' })
+    try {
+      const response = await fetch('https://formspree.io/f/mgoldpad', {
+        method: 'POST',
+        headers: {
+          'Accept': 'application/json',
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData),
+      })
 
-      // Reset success message after 5 seconds
-      setTimeout(() => setIsSubmitted(false), 5000)
-    }, 1500)
+      if (response.ok) {
+        setIsLoading(false)
+        setIsSubmitted(true)
+        setFormData({ name: '', email: '', phone: '', eventDate: '', eventType: '', message: '' })
+
+        // Reset success message after 5 seconds
+        setTimeout(() => setIsSubmitted(false), 5000)
+      } else {
+        console.error('Form submission failed')
+        setIsLoading(false)
+        alert('There was an error submitting your form. Please try again.')
+      }
+    } catch (error) {
+      console.error('Error:', error)
+      setIsLoading(false)
+      alert('There was an error submitting your form. Please try again.')
+    }
   }
 
   const contactInfo = [
