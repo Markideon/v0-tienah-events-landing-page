@@ -1,11 +1,15 @@
 import type { Metadata } from 'next'
-import { Geist, Geist_Mono, Playfair_Display } from 'next/font/google'
+import { Cormorant_Garamond, Inter, Playfair_Display } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import Navigation from '@/components/Navigation'
 import './globals.css'
 
-const geist = Geist({ subsets: ["latin"] });
-const geistMono = Geist_Mono({ subsets: ["latin"] });
+const inter = Inter({ subsets: ["latin"] });
+const cormorant = Cormorant_Garamond({ 
+  subsets: ["latin"], 
+  weight: ["400", "600", "700"],
+  variable: '--font-display'
+});
 const playfair = Playfair_Display({ subsets: ["latin"], variable: '--font-serif' });
 
 export const metadata: Metadata = {
@@ -43,8 +47,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={geist.className} suppressHydrationWarning>
-      <body className={`font-sans antialiased ${geistMono.className} ${playfair.variable}`}>
+    <html lang="en" className={inter.className} suppressHydrationWarning>
+      <body className={`font-sans antialiased ${cormorant.variable} ${playfair.variable}`}>
         <Navigation />
         {children}
         <Analytics />
