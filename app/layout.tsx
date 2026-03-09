@@ -43,8 +43,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${geist.className} ${geistMono.className} ${playfair.variable}`}>
-      <body className="font-sans antialiased">
+    <html lang="en" className={geist.className}>
+      <body className={`font-sans antialiased ${geistMono.className} ${playfair.variable}`}>
         <Navigation />
         {children}
         <Analytics />
