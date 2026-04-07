@@ -16,21 +16,21 @@ export default function Home() {
   }, [])
 
   const heroImages = [
-    '/nigerian-wedding-1.jpg',
-    '/nigerian-engagement-1.jpg',
-    '/nigerian-owambe-1.jpg',
-    '/nigerian-anniversary-1.jpg',
+    'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20260224-WA0032_njjphu-LkwSzRlnyi2KjXGc3DOYu5sxNQIt4K.jpg',
+    'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20260224-WA0034_srhdh6-8TUc4ZXL4nWLK6I9xCACDbK5HOx6t0.jpg',
+    'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20260224-WA0033_obk7u6-PzqbWRQlxEBjLwMzdfqXR4w54YVR9V.jpg',
+    'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20260224-WA0032_njjphu-LkwSzRlnyi2KjXGc3DOYu5sxNQIt4K.jpg',
   ]
 
   const galleryImages = [
-    '/nigerian-wedding-1.jpg',
-    '/nigerian-engagement-1.jpg',
-    '/nigerian-owambe-1.jpg',
-    '/nigerian-corporate-1.jpg',
-    '/nigerian-surprise-1.jpg',
-    '/nigerian-reception-1.jpg',
-    '/nigerian-party-1.jpg',
-    '/nigerian-anniversary-1.jpg',
+    'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20260224-WA0034_srhdh6-8TUc4ZXL4nWLK6I9xCACDbK5HOx6t0.jpg',
+    'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20260224-WA0032_njjphu-LkwSzRlnyi2KjXGc3DOYu5sxNQIt4K.jpg',
+    'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20260224-WA0033_obk7u6-PzqbWRQlxEBjLwMzdfqXR4w54YVR9V.jpg',
+    'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20260224-WA0034_srhdh6-8TUc4ZXL4nWLK6I9xCACDbK5HOx6t0.jpg',
+    'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20260224-WA0033_obk7u6-PzqbWRQlxEBjLwMzdfqXR4w54YVR9V.jpg',
+    'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20260224-WA0032_njjphu-LkwSzRlnyi2KjXGc3DOYu5sxNQIt4K.jpg',
+    'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20260224-WA0034_srhdh6-8TUc4ZXL4nWLK6I9xCACDbK5HOx6t0.jpg',
+    'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20260224-WA0033_obk7u6-PzqbWRQlxEBjLwMzdfqXR4w54YVR9V.jpg',
   ]
 
   const services = [
@@ -223,8 +223,8 @@ export default function Home() {
               className="relative h-96 md:h-full md:min-h-96 rounded-2xl overflow-hidden shadow-xl"
             >
               <img
-                src="/nigerian-reception-1.jpg"
-                alt="Tienah Events"
+                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20260224-WA0034_srhdh6-8TUc4ZXL4nWLK6I9xCACDbK5HOx6t0.jpg"
+                alt="Tienah Events wedding party"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
